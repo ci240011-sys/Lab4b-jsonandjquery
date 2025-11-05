@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <title>Books</title>
+</head>
+<body>
+<script>
+const stuData = {
+    "Books": [
+        {
+            "title": "The Great Gatsby",
+            "author": "F. Scott Fitzgerald", 
+            "publicationYear": 1925,
+            "genres": ["Fiction", "Classic"]
+        },
+        {
+            "title": "To Kill a Mockingbird", 
+            "author": "Harper Lee",
+            "publicationYear": 1960,
+            "genres": ["Fiction", "Coming-of-Age"]
+        }
+    ]
+};
+
+console.log("Title of the first book:", stuData.Books[0].title);
+ 
+console.log("Author of the second book:", stuData.Books[1].author);
+
+console.log("Genres of all books:");
+stuData.Books.forEach((book, index) => {
+    console.log(`Book ${index + 1} genres:`, book.genres.join(', '));
+});
+</script>
+</body>
+</html>
